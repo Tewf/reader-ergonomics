@@ -22,6 +22,19 @@ et pour les modèles de langue qui écrivent.
 
 [Read in English](README.md)
 
+## L'essayer
+
+Une seule commande, rien à installer au-delà de la bibliothèque standard de Python, lancée sur ce dépôt lui-même :
+
+```console
+python3 checks/run.py .
+warning  long-sentences       CHANGELOG.md:24  a sentence of 46 words, past 35: split it ("- counts three more answers as a server ...")
+warning  long-sentences       CHANGELOG.md:30  a sentence of 43 words, past 35: split it ("- decodes a DOI before quoting it for ...")
+notice   tier 'meaning' skipped: its library is not installed (see checks/README.md)
+judgment: 32 question(s), 31 answered in checks/judgments.toml, 1 written to checks/out/needs-judgment.md
+0 error(s), 2 warning(s); tiers run: program; skipped: meaning
+```
+
 ## Par où commencer
 
 | Vous êtes | Commencez par |

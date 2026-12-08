@@ -19,6 +19,19 @@ write.
 
 [Lire en français](README.fr.md). The content is in English; only this page has a French version.
 
+## Run it
+
+One command, nothing to install beyond the Python standard library, run on this repository itself:
+
+```console
+python3 checks/run.py .
+warning  long-sentences       CHANGELOG.md:24  a sentence of 46 words, past 35: split it ("- counts three more answers as a server ...")
+warning  long-sentences       CHANGELOG.md:30  a sentence of 43 words, past 35: split it ("- decodes a DOI before quoting it for ...")
+notice   tier 'meaning' skipped: its library is not installed (see checks/README.md)
+judgment: 32 question(s), 31 answered in checks/judgments.toml, 1 written to checks/out/needs-judgment.md
+0 error(s), 2 warning(s); tiers run: program; skipped: meaning
+```
+
 ## Where to start
 
 | You are | Start at |
